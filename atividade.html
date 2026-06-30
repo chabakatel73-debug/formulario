@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h1>Cadastro do aluno</h1>
+    <form>
+        
+        <!-- input text e o bagulhete de "este campo é obrigatórtio" -->
+        <label for="nome">nome:</label>
+        <input type="text" name="nome" id="nome" placeholder="insira seu nome aqui" required>
+
+        <!-- input email -->
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" placeholder="insira seu email" required>
+
+        <!-- input senha -->
+         <label for="password">senha: </label>
+         <input type="password" name="password" id="password" placeholder="Sua vai senha aqui" required>
+
+        <!--input data  -->
+        <label for="date">data de nascimento</label>
+        <input type="date" name="date" id="date" required>
+
+        <!-- input select -->
+         <label for="cidade">cidade: </label>
+        <select name="cidade" id="cidade" required>
+            <option>Selecione sua cidade</option>
+            <option>londrina</option>
+            <option>curitiba</option>
+            <option>sertanopolis</option>
+            <option>porto alegre</option>
+            <option>anta gorda</option>
+
+
+        </select>
+
+
+        <!-- input radio -->
+
+        <label for="genero">oque você é?</label>
+        <input type="radio" name="genero"required> 
+        macho
+
+        <input type="radio" name="genero"required>
+        Muié
+
+        <input type="radio" name="genero">
+        fresco
+        <!-- input checkbox -->
+         <label>
+            <input type="checkbox" id="opcoes" required >
+            Aceito os termos
+         </label>
+
+          <!-- botão -->
+           <button type="submit">
+            Cadastrar
+           </button>
+
+    </form>
+</body>
+</html>
